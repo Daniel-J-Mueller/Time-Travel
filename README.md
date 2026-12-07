@@ -4,9 +4,9 @@
 
 *A small collection of some real pop culture references to my time travel endeavours. Images are included below alongside the commentary. Click any image to view it at full size.*
 
-It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all of God's children. Evil has had a tendency to monetize my suffering, and twist stories of my life to make it seem as though I am malevolent. I am not. I am a faithful Christian, and that will never change.
+It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all of God's beautiful creation. Evil has had a tendency to monetize my suffering, and twist stories of my life to make it seem as though I am malevolent. I am not. I am a faithful Christian, and that will never change.
 
-Much of this stuff is very twisted in ways you are not likely to understand much at all unless you repent and spend time with the Lord. The levels of blasphemy throughout these shows are intentionally dense and confusing to navigate. I don't share them as though I aspire to them. That's why blatant blasphemy and using the Lord's name in vain is so rampant throughout pop culture media, among other horrible tropes about God and the saints of God.
+Much of this stuff is very twisted in ways you are not likely to understand much at all unless you repent and spend time in the Word. The levels of blasphemy throughout these shows are intentionally dense and confusing to navigate. I don't share them as though I aspire to them. That's why blatant blasphemy and using the Lord's name in vain is so rampant throughout pop culture media, among other horrible tropes about God and the saints of God.
 
 If you are wondering 'what makes me so special', begin here. (https://github.com/Daniel-J-Mueller/Daniel-J-Mueller/blob/main/Societal_Progression_part1.pdf), and you will begin to understand the severity of the ramifications of the introduction of AI into our society.
 
