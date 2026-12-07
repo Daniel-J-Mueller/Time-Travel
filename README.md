@@ -101,9 +101,9 @@ Silicon Valley is an American HBO comedy series following Richard Hendricks and 
 
 The name of their company, Pied Piper, represents the relationship I have with several Silicon Valley companies of whom I feel they are indebted to my research. Many or most of my ideas are responsible for some real world product or service, and I have never been formally compensated in any capacity. For instance, the AI industry is a $7T industry, that I feel would not exist without my labors.
 
-I have faced similar corporate turmoil in my tenure with my compression algorithm startup. The decentralized internet launch which could break global encryption is a reference to the AI (as seen in the show) which ends up enabling me to create a real technique to bypass and break encryption as it exists today. Upon discovering this, I chose to delete the technology fully and permanently, which could have otherwise been used to claim the arbitrary Bitcoin wallets as my own.
+I have faced similar corporate turmoil in my tenure with my compression algorithm startup. The decentralized internet launch which could break global encryption is a reference to the AI (as seen in the show) which ends up enabling me to create a real technique to bypass and break encryption as it exists today. Upon discovering this, I chose to delete the technology fully and permanently, which could have otherwise been used to claim the arbitrary Bitcoin wallets as my own. (update: this just happened :/, the NSA got my stuff).
 
-The Satanist in the show, Gilfoyle, represents a common theme in some California companies, who chose to mock myself and other Christians by becoming overtly Satanic. In the show, Gilfoyle is normalized, which is essentially how things are presently in the real world, in Silicon Valley and San Francisco.
+The Satanist in the show, Gilfoyle, represents a real band of Satanists in Silicon Valley and San Francisco in a playful fashion, whereas their real-world counterpart genuinely aims to control, dominate, and overthrow the Lord God Almighty, a pursuit which will fail and likely result in the damnation of countless souls as a result of their deliberative actions.
 
 Pied Piper creates a revolutionary new compression algorithm, which is emblematic of my startup’s compression algorithm, which similarly compresses textual data in a new and performant manner.
 
