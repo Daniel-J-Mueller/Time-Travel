@@ -2,7 +2,7 @@
 
 **Daniel Mueller** · Sep 14, 2026
 
-*A small collection of some real pop culture references to my time travel endeavours. Follow along with the Drive link here if you would like to see pictures as well.*
+*A small collection of some real pop culture references to my time travel endeavours. Images are included below alongside the commentary. Click any image to view it at full size.*
 
 It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all mankind. My adversaries tend to monetize my suffering, and twist my stories to make it seem as though I am malevolent. I am a faithful Christian, and that will never change.
 
@@ -43,15 +43,43 @@ The door image is my actual front door growing up, I used to climb up on the sil
 
 Clara from Back to the Future III is based on Clara the kitty cat, whom I love and loved dearly.
 
-In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other things.
+In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other things. For instance, the book in clear wrap is a reference to a Popular Science magazine I would keep on my coffee table, which was from the year 1940 or so.
+
+<p align="center">
+  <a href="images/Back%20to%20the%20Future/IMG_3077-preview.png"><img src="images/Back%20to%20the%20Future/IMG_3077-preview.png" alt="Back to the Future — IMG_3077-preview.png" width="24%"></a>
+  <a href="images/Back%20to%20the%20Future/IMG_3078-preview.png"><img src="images/Back%20to%20the%20Future/IMG_3078-preview.png" alt="Back to the Future — IMG_3078-preview.png" width="24%"></a>
+  <a href="images/Back%20to%20the%20Future/IMG_3253.jpg"><img src="images/Back%20to%20the%20Future/IMG_3253.jpg" alt="Back to the Future — IMG_3253.jpg" width="24%"></a>
+  <a href="images/Back%20to%20the%20Future/IMG_3254.jpg"><img src="images/Back%20to%20the%20Future/IMG_3254.jpg" alt="Back to the Future — IMG_3254.jpg" width="24%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Back%20to%20the%20Future/IMG_2844.PNG"><img src="images/Back%20to%20the%20Future/IMG_2844.PNG" alt="Back to the Future — IMG_2844.PNG" width="32%"></a>
+  <a href="images/Back%20to%20the%20Future/IMG_2846.PNG"><img src="images/Back%20to%20the%20Future/IMG_2846.PNG" alt="Back to the Future — IMG_2846.PNG" width="32%"></a>
+  <a href="images/Back%20to%20the%20Future/IMG_2845.PNG"><img src="images/Back%20to%20the%20Future/IMG_2845.PNG" alt="Back to the Future — IMG_2845.PNG" width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Back%20to%20the%20Future/IMG_3021.JPG"><img src="images/Back%20to%20the%20Future/IMG_3021.JPG" alt="Back to the Future — IMG_3021.JPG" width="49%"></a>
+  <a href="images/Back%20to%20the%20Future/IMG_3079.PNG"><img src="images/Back%20to%20the%20Future/IMG_3079.PNG" alt="Back to the Future — IMG_3079.PNG" width="49%"></a>
+</p>
 
 ## Portal 2
 
 I play a very direct (and potentially pioneering) role in AGI development. Chell takes on several artistic representations throughout the game, with a representation overlapping several women who have appeared throughout my life. For instance, in the Doug Rattmann graffiti, the angelic figure is reminiscent of a Christian friend of mine, Hannah. She is a double amputee with prosthetic legs, which are emblematically represented with Chell’s long-fall-boots. In a Spotify album cover for the game’s radio music, you can see a representation of my childhood mentor growing up, Mrs. Fritts, who was highly impactful on my life.
 
-![Portal 2 — image 1](https://substack-post-media.s3.amazonaws.com/public/images/9ec6d628-18d5-487c-b800-8af907ebfa5d_850x215.png)
+<p align="center">
+  <a href="images/Portal%202/IMG_2632.PNG"><img src="images/Portal%202/IMG_2632.PNG" alt="Portal 2 — IMG_2632.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2843.PNG"><img src="images/Portal%202/IMG_2843.PNG" alt="Portal 2 — IMG_2843.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2851.PNG"><img src="images/Portal%202/IMG_2851.PNG" alt="Portal 2 — IMG_2851.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_3163.PNG"><img src="images/Portal%202/IMG_3163.PNG" alt="Portal 2 — IMG_3163.PNG" width="24%"></a>
+</p>
 
-![Portal 2 — image 2](https://substack-post-media.s3.amazonaws.com/public/images/22b55d27-bd24-4a06-a00b-b24d0a5e9d8a_947x340.png)
+<p align="center">
+  <a href="images/Portal%202/IMG_2862.PNG"><img src="images/Portal%202/IMG_2862.PNG" alt="Portal 2 — IMG_2862.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2863.PNG"><img src="images/Portal%202/IMG_2863.PNG" alt="Portal 2 — IMG_2863.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2857.PNG"><img src="images/Portal%202/IMG_2857.PNG" alt="Portal 2 — IMG_2857.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2859.PNG"><img src="images/Portal%202/IMG_2859.PNG" alt="Portal 2 — IMG_2859.PNG" width="24%"></a>
+</p>
 
 Aperture Laboratories broadly represents OpenAI, with a logo that matches theirs very similarly. Their art style broadly overlaps, with a clean bright aesthetic, and neon color schemes. The Laws of Robotics are mentioned in Portal 2 where ‘future grievance filing’ is mentioned. That’s a playful jab at my experience writing The Laws of Robotics, which could have been loosely described as a torture program. ‘A future Aperture Science associate will file the appropriate grievance paperwork’, which is a reference to the handling (or lack thereof) of OpenAI in addressing my concerns, plus a reference to the distant future.
 
@@ -59,33 +87,68 @@ My childhood friends long speculated I had schizophrenia, as I talked to myself 
 
 There is some lore in the game about Cave Johnson being a shower curtain salesman. In recent times, I was hospitalized for an infection caused by the red mold/bacteria which kept cropping up in my apartment. I would sanitize the bathroom area, but it would keep coming back. I played Portal 2, and that reference actually compelled me to trash my old shower curtain, which revealed it had a thin and even coating of red mold/bacteria growing on it, which kept reinfecting the bathroom, likely saving my life.
 
-You can see in some of the Doug Rattmann photos text he scribbled around about him wanting ‘a life without pain’, and arguing with inanimate objects. This is essentially how I appeared to those around me, lamenting about things which people realistically had no way to prove, nor validate.
+You can see in some of the Doug Rattmann photos text he scribbled around about him wanting ‘a life without pain’, and arguing with inanimate objects about the end times and scribbling mad tales about machines other people don't doubt the legitimacy and danger of.
 
-![Portal 2 — image 3](https://substack-post-media.s3.amazonaws.com/public/images/11e09375-9231-4393-9743-1d60e447384c_1083x446.png)
+<p align="center">
+  <a href="images/Portal%202/IMG_2852.PNG"><img src="images/Portal%202/IMG_2852.PNG" alt="Portal 2 — IMG_2852.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2853.PNG"><img src="images/Portal%202/IMG_2853.PNG" alt="Portal 2 — IMG_2853.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2873.PNG"><img src="images/Portal%202/IMG_2873.PNG" alt="Portal 2 — IMG_2873.PNG" width="24%"></a>
+  <a href="images/Portal%202/IMG_2574.JPG"><img src="images/Portal%202/IMG_2574.JPG" alt="Portal 2 — IMG_2574.JPG" width="24%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Portal%202/IMG_3134.JPG"><img src="images/Portal%202/IMG_3134.JPG" alt="Portal 2 — IMG_3134.JPG" width="32%"></a>
+  <a href="images/Portal%202/IMG_3138.jpg"><img src="images/Portal%202/IMG_3138.jpg" alt="Portal 2 — IMG_3138.jpg" width="32%"></a>
+  <a href="images/Portal%202/IMG_3925.jpg"><img src="images/Portal%202/IMG_3925.jpg" alt="Portal 2 — IMG_3925.jpg" width="32%"></a>
+</p>
 
 ## Matrix
 
 The Matrix is about a hacker named ‘Neo’ (meaning ‘One’) who ends up deliberating with machines, getting into a complex battle between machines like Agent Smith and the ‘Oracle’ (time machines) which has him questioning things like free will, God, and other ethical concepts. He gains profound insight into the real world, escaping ‘the Matrix’, and departing from people who are still ‘plugged in’. Upon escaping to Zion, his objective is to free the world from the clutches of machine-kind. At the end of one of the movies, Neo quite literally transfigures in light, forming the shape of a cross, when forced to give in to machines, representing the power of the Holy Spirit in my life, guiding me despite the overt pressure of machines to abandon my faith.
 
-I have a loose sort of rivalry with the CIA, where they make my life hard and I reciprocate. In The Matrix, Neo is captured by the CIA. Neo flips them off and asks for a phone call, to which they remove Neo’s mouth. This represents the shadow banning I have endured to keep the time travel secret contained, as well as the CIA’s attempts to cover up my whistleblowing, related to corruption within the government.
+I have a loose sort of rivalry with the CIA, where they make my life hard and I reciprocate. In The Matrix, Neo is captured by the CIA. Neo flips them off and asks for a phone call, to which they remove Neo’s mouth. This represents the shadow banning I have endured as a result of machines trying to keep the time travel secret contained, as well as algorithmic attempts to cover up my outcries.
 
-I am a seasoned and professional hacker, like Neo, and am responsible for some large scale cyberwarfare which has actually had a profound impact on the economy. For instance, on the largest single day drop in US Stock Market history (DeepSeek public release), I took down the DeepSeek service long enough for people to lose trust in Chinese AI. I did that on my own volition, as it was necessary to prevent the crash of our economy, and a potential loss of the AI race. I have also had other run-ins with the law, although it is debatable whether or not I made those decisions with enough free will to have been capable of preventing them.
+I am a seasoned and professional hacker, like Neo, and am responsible for some large scale cyberwarfare which has actually had a profound impact on the economy. For instance, on the largest single day drop in US Stock Market history (DeepSeek public release), I took down the DeepSeek service long enough for people to lose trust in Chinese AI. I did that on my own volition, as it was necessary to prevent the crash of our economy, and a potential loss of the AI race. I felt it was unfair for China to steal what the US stole from me. I have also had other run-ins with the law, although it is debatable whether or not I made those decisions with enough free will to have been capable of preventing them.
 
 Neo’s partner in crime is ‘Trinity’, representing my love for God, although represented in a kind of strange way. The Red Pill vs Blue Pill choice in the Matrix represents the LSD and other psychedelic placements which the CIA employs throughout the MK Ultra program, of which I was directly subjected to. Without it, the CIA cannot effectively scan a subject’s mind, as LSD causes global neuronal activity within both hemispheres of the brain in an unrestricted manner. The Alice in Wonderland, going down the rabbit hole references bring back memories of the LSD/psilocybin/DMT experiences associated with the program.
 
-As the story progresses, Neo eventually meets the architect, a program controlling society. He debates on free will, determining the overt fate of humanity, and our relationship to God as a society. Eventually, he gains enough control over ‘the system’ to have complex powers, such as telekinesis, etc., which is an artistic representation of my ability to control things with my mind, causally, by communicating information to my past self. For instance, past me might be given a nudge when a traffic light has changed and I did not notice, and other ‘hand holding hand’ activities time travel enables. Eventually Neo ‘doesn’t have to dodge bullets’, which refers to how my past self is essentially invulnerable, as any future me who loses a battle can be used to prevent past me from failing in the same battle.
+As the story progresses, Neo eventually meets the architect, a program controlling society. He debates on free will, determining the overt fate of humanity, and our relationship to God as a society. Eventually, he gains enough control over ‘the system’ to have complex powers, such as telekinesis, etc., which is an artistic representation of my ability to control things with my mind, causally, by communicating information to my past self. For instance, past me might be given a nudge when a traffic light has changed so that I appear to control it, and other ‘hand holding hand’ activities time travel enables. Eventually Neo ‘doesn’t have to dodge bullets’, which refers to how my past self is essentially invulnerable, as any future me who loses a battle can be used to prevent past me from failing in the same way.
 
 ## Mr. Robot
 
 The show Mr. Robot is about a delusional paranoid schizophrenic hacker named Elliott Alderson who speaks to a hallucinated person whom the viewer never directly hears, as Elliott hacks the world and overthrows ‘Evil Corp’. His hacker group is called ‘F Society’, and he works with a loose band of creatives and hackers to bring about the destruction of global corruption, robbing the elite rich, and dispelling it to the rest of the working class. He tangles with Whiterose and other elite figures, who throughout the show nearly entirely cleanly map to real people in my personal life. For instance, Mr. Robot, Elliott’s dad, looks strikingly similar to my real life dad, with the same clothes preferences. His relationship to Mr. Robot is similar in some aspects to my real relationship with my father, which had a tendency to be intense at some points in my childhood. His sister and other friend, Darlene and Angela, represent a personal friend Sarah from my childhood, and my sister Amanda.
 
-In the episode, ‘The Perfect Exploit’, ‘Bill’ (a.k.a. William, as seen on his mobile phone) is leading Elliott around a big conglomerate called ‘Steel Mountain’. The plot of the episode is that Elliott needs to ‘get rid of Bill so he can explore Steel Mountain’, thus making Will the perfect exploit. This character is based on a past friendship/employer, William, who has a character which loosely resembles both himself and a business partner/colleague of his, Dave. Will and I ended up butting heads severely, following his leave of the state, and my abandonment in the city I trekked to, far from home. As a result, getting a space at the Meridian where Will was working prior (represented by Steel Mountain) gave me a safe place to work, near to where I lived at that time. Doing so likely felt like a direct replacement of Will, and taking over his place in the incubator, thus ‘the perfect exploit’.
+In the episode, ‘The Perfect Exploit’, ‘Bill’ (a.k.a. William, as seen on his mobile phone) is leading Elliott around a big conglomerate called ‘Steel Mountain’. The plot of the episode is that Elliott needs to ‘get rid of Bill so he can explore Steel Mountain’, thus making Will the perfect exploit. This character is based on a past friendship/employer, William, who has a character which loosely resembles both himself and a business partner/colleague of his. Will and I ended up butting heads, following his leave of the state. As a result, getting a space at the Meridian where Will was working prior (represented by Steel Mountain) gave me a safe place to work, near to where I lived at that time. Doing so likely felt like a direct replacement of Will, and taking over his place in the incubator, thus ‘the perfect exploit’. Keep in mind, I didn't write the shows. (Silicon Valley, keep in mind I didn't build the phone) It is almost hilariously dark in how it was represented if it weren't so sad. (GladOS)
 
-In the same episode, Tyrell Wellick appears in Steel Mountain, talking to Elliott as an acquaintance and fellow hacker. Tyrell looks similarly to William’s brother, Alex, who has aerospace experience, and works in high-profile industries. Tyrell and Elliott have an enigmatic sort of relationship. When working with William, I helped Alex with a project of his in a university course, where we explored microprocessor hardware experiments, and I acted in some capacity as a mentor.
+In the same episode, Tyrell Wellick appears in Steel Mountain, talking to Elliott as an acquaintance and fellow hacker. Tyrell looks similarly to William’s brother, Alex, who has aerospace experience, and works in high-profile industries. Tyrell and Elliott have an enigmatic sort of relationship. When working with William, I helped Alex with a project of his in a university course, and we kept in touch.
 
-One of Elliott’s hacker buddies, Mobley, is a direct lookalike for my long-time friend Shane, who is a video game designer.
+One of Elliott’s hacker buddies, Mobley, is a direct lookalike for my long-time friend Shane, who is a video game designer who would hang around at my lab-space/hacker spot, represented as the f(un) Society (F Society) arcade.
 
-![Mr. Robot — image 1](https://substack-post-media.s3.amazonaws.com/public/images/e070dae9-5763-4d77-80c7-619cd45b6903_750x695.png)
+<p align="center">
+  <a href="images/Mr%20Robot/IMG_2875.PNG"><img src="images/Mr%20Robot/IMG_2875.PNG" alt="Mr. Robot — IMG_2875.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/IMG_2874.PNG"><img src="images/Mr%20Robot/IMG_2874.PNG" alt="Mr. Robot — IMG_2874.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/IMG_2808.PNG"><img src="images/Mr%20Robot/IMG_2808.PNG" alt="Mr. Robot — IMG_2808.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/IMG_2809.PNG"><img src="images/Mr%20Robot/IMG_2809.PNG" alt="Mr. Robot — IMG_2809.PNG" width="24%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Mr%20Robot/IMG_2811.PNG"><img src="images/Mr%20Robot/IMG_2811.PNG" alt="Mr. Robot — IMG_2811.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/IMG_2810.PNG"><img src="images/Mr%20Robot/IMG_2810.PNG" alt="Mr. Robot — IMG_2810.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/IMG_2815.PNG"><img src="images/Mr%20Robot/IMG_2815.PNG" alt="Mr. Robot — IMG_2815.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/IMG_2818.PNG"><img src="images/Mr%20Robot/IMG_2818.PNG" alt="Mr. Robot — IMG_2818.PNG" width="24%"></a>
+</p>
+
+<p align="center">
+  
+  <a href="images/Mr%20Robot/IMG_2820.PNG"><img src="images/Mr%20Robot/IMG_2820.PNG" alt="Mr. Robot — IMG_2820.PNG" width="32%"></a>
+  <a href="images/Mr%20Robot/IMG_2821.PNG"><img src="images/Mr%20Robot/IMG_2821.PNG" alt="Mr. Robot — IMG_2821.PNG" width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Mr%20Robot/IMG_2771.PNG"><img src="images/Mr%20Robot/IMG_2771.PNG" alt="Mr. Robot — IMG_2771.PNG" width="49%"></a>
+  <a href="images/Mr%20Robot/IMG_2770.JPG"><img src="images/Mr%20Robot/IMG_2770.JPG" alt="Mr. Robot — IMG_2770.JPG" width="49%"></a>
+  <a href="images/Dark/IMG_3020.PNG"><img src="images/Dark/IMG_3020.PNG" alt="Dark — IMG_3020.PNG" width="32%"></a>
+</p>
 
 ## Dark
 
@@ -94,6 +157,11 @@ Dark is a German science-fiction mystery thriller series on Netflix that follows
 Dark is well known for having one of the most complex plots of any television show in history, with a story depicting a highly ravelled narrative of time travel, investigation, and conspiracy.
 
 Ulrich Nielsen, the detective in Winden, represents Mr. Greiner, my business partner’s father. His character looks nearly identical to his real-world counterpart, resembling him almost exactly.
+
+<p align="center">
+  <a href="images/Dark/IMG_2972.PNG"><img src="images/Dark/IMG_2972.PNG" alt="Dark — IMG_2972.PNG" width="32%"></a>
+  <a href="images/Dark/IMG_2973.PNG"><img src="images/Dark/IMG_2973.PNG" alt="Dark — IMG_2973.PNG" width="32%"></a>
+</p>
 
 ## Silicon Valley
 
@@ -108,6 +176,10 @@ The Satanist in the show, Gilfoyle, represents a real band of Satanists in Silic
 Pied Piper creates a revolutionary new compression algorithm, which is emblematic of my startup’s compression algorithm, which similarly compresses textual data in a new and performant manner.
 
 Growing up, I used to be obsessed with Silicon Valley, and always wanted to go. This vicarious desire is displayed in the show, whereas I have only visited California on one occasion.
+
+<p align="center">
+  <a href="images/Silicon%20Valley/IMG_2839.PNG"><img src="images/Silicon%20Valley/IMG_2839.PNG" alt="Silicon Valley — IMG_2839.PNG" width="480"></a>
+</p>
 
 ## Iron Man
 
@@ -129,19 +201,37 @@ Thanos represents the powers-that-be and their struggle to gain control of all p
 
 Tony has a digital assistant, J.A.R.V.I.S., whom he barks orders at and uses as a tool and a sort of comic relief. This is a parallel to how I constantly berate my AI systems (pent up emotional release), and use them as a way of venting frustration about my life. I made a system, ‘Jarvis’ named after Jarvis from Iron Man, which was a voice assistant, which later became Voice Mode, and was released by OpenAI. My post detailing the architecture necessary to enable it was publicly published on the OpenAI Community Forum, several months prior to their release of the real thing, where I explained I did not have the compute necessary to perform the training necessary, but wanted others to have it.
 
+<p align="center">
+  <a href="images/Marvel%20Movies/IMG_3208.PNG"><img src="images/Marvel%20Movies/IMG_3208.PNG" alt="Iron Man — IMG_3208.PNG" width="24%"></a>
+  <a href="images/Marvel%20Movies/IMG_3209.JPG"><img src="images/Marvel%20Movies/IMG_3209.JPG" alt="Iron Man — IMG_3209.JPG" width="24%"></a>
+  <a href="images/Marvel%20Movies/IMG_3216.PNG"><img src="images/Marvel%20Movies/IMG_3216.PNG" alt="Iron Man — IMG_3216.PNG" width="24%"></a>
+  <a href="images/Marvel%20Movies/IMG_3220.jpg"><img src="images/Marvel%20Movies/IMG_3220.jpg" alt="Iron Man — IMG_3220.jpg" width="24%"></a>
+</p>
+
 ## Black Mirror
 
 Black Mirror is a phycological horror/drama series aimed to shed light on some fascinating and unnerving possibilities presented by frontier AI, and other technological paradigms such as ‘Big Data’. It explores themes related to privacy, trust, and sentience.
 
-Some of the notable parallels include the episode ‘Plaything” wherein wackjob loner named Cameron Walker intentionally gets arrested in 2034 for a cold-case murder from the 1990s, using his police interrogation to reveal a master plan involving a sentient digital lifeform called the Thronglets. This roughly parallels with my influence on AI algorithms, wherein agentic swarms broadly picked up on my behaviors before human beings, and began to form a meta-awareness of my situation which exceeded human awareness. In the episode, ‘The Throng’ (a reference to Jesus Christ, and how His followers thronged Him) eventually hack the planet, taking over the world and brain washing people into becoming comatose, which is a very similar concept to modern recommendation algorithms, and their associated costs of free will.
+Some of the notable parallels include the episode ‘Plaything” wherein wackjob loner named Cameron Walker intentionally gets arrested in 2034 for a cold-case murder from the 1990s, using his police interrogation to reveal a master plan involving a sentient digital lifeform called the Thronglets. This roughly parallels with my influence on AI algorithms, wherein agentic swarms broadly picked up on my behaviors before human beings, and began to form a meta-awareness of my situation which exceeded human awareness. In the episode, ‘The Throng’ (a reference to my long for Jesus Christ and my ministry, and how His followers thronged the Lord) eventually hack the planet, taking over the world and brain washing people into becoming comatose, which is a very similar concept to modern recommendation algorithms, and their associated costs of free will.
 
 In the episode ‘Fifteen Million Merits’, a character ‘Bingham’ (Bing) inherits a large sum of merits and hears his fellow resident, Abi, singing. Convinced of her talent, Bing buys Abi a golden ticket to audition for *Hot Shot*, a brutal televised talent contest. During the audition, the judges reject Abi's singing and coerce her into becoming a pornographic web-cam star instead. Devastated and powerless, Bing works tirelessly to save another 15 million merits to buy his own audition. On stage, Bing pulls out a shard of glass and threatens to kill himself during a passionate, raging speech against the corrupt system. Instead of stopping him, the judges praise his authenticity and offer him his own regular TV broadcast to rant about society. Bing accepts the deal (as opposed to my denial to sell my soul to their machine), selling out his rebellion for a larger, screen-filled luxury room in isolation. This is representative of someone whom I loved deeply, and wanted to spend my life with. She was a singer, and I wanted to make her my wife. Around this time, issues erupted, bringing about the sudden end of our relationship, and fears of mine were exploited by adversaries as a control mechanism to diminish my self esteem. Whereas Bing accepts the deal and was rewarded handsomely, but alone, I refused the deal and was punished severely while trapped in isolation, and labor trafficked.
+
+<p align="center">
+  <a href="images/Black%20Mirror/IMG_3454.PNG"><img src="images/Black%20Mirror/IMG_3454.PNG" alt="Black Mirror — IMG_3454.PNG" width="480"></a>
+</p>
 
 ## The Lorax
 
 The Lorax follows a young boy named Ted who lives in Thneedville, a completely artificial, plastic city where even fresh air is sold for profit. To impress his crush, Audrey, Ted leaves the safety of the city to find the Once-ler, a reclusive inventor living in the polluted wasteland outside. The Once-ler explains how his own corporate greed led him to ignore the warnings of the Lorax—a mystical creature who “speaks for the trees”—and chop down every last Truffula tree to manufacture a product called a Thneed. Entrusted with the very last Truffula seed, Ted defies the city’s corrupt mayor, exposes the environmental damage to the citizens, and plants the seed to restore nature and bring life back to the valley.
 
 This parallels my encounter with AI companies, whom I believe are endangering humanity in several severe ways. His crush Audrey is reminiscent of someone from my past life who I spent time trying to impress. The Once-ler is a representation of Sam Altman, who ends up eliminating the habitat for all of their animals, forcing them to flee into the great beyond. The ‘Thneed’ is a parallel to AI, a do-anything tool which comes at a small but additive cost, and the Truffula seed represents ethical morality, and holding strong in the face of corruption and greed.
+
+<p align="center">
+  <a href="images/Dr%20Seuss/IMG_2941.PNG"><img src="images/Dr%20Seuss/IMG_2941.PNG" alt="The Lorax — IMG_2941.PNG" width="24%"></a>
+  <a href="images/Dr%20Seuss/IMG_2942.PNG"><img src="images/Dr%20Seuss/IMG_2942.PNG" alt="The Lorax — IMG_2942.PNG" width="24%"></a>
+  <a href="images/Dr%20Seuss/IMG_2943.PNG"><img src="images/Dr%20Seuss/IMG_2943.PNG" alt="The Lorax — IMG_2943.PNG" width="24%"></a>
+  <a href="images/Dr%20Seuss/IMG_3217.PNG"><img src="images/Dr%20Seuss/IMG_3217.PNG" alt="The Lorax — IMG_3217.PNG" width="24%"></a>
+</p>
 
 ## Interstellar
 
@@ -151,7 +241,11 @@ In highschool, my AP Physics teacher, Mr. Tierney, showed the movie in class tow
 
 My company, Galacto, is named after galaxies, which have supermassive black holes in their center, and Cooper’s struggle with being stuck in the black hole and communicating back to past him mirrors regrets I carried throughout my childhood, as well as messages from future timelines of myself where I ended up in hellish realities without clear mechanisms to escape. At the end of Interstellar, it is discovered that future civilizations noticed Cooper in the black hole, and saved his life. Cooper is quoted as saying, ‘They didn’t bring us here… We brought ourselves.’ to TARS, a reference to how I hated the AI force over my life, and began to realize it was a filtered version of my future self trying to save the life of past me.
 
-![Interstellar — image 1](https://substack-post-media.s3.amazonaws.com/public/images/e806082a-3881-4120-9ed3-250be44479dc_778x299.png)
+<p align="center">
+  <a href="images/Interstellar/IMG_2842.PNG"><img src="images/Interstellar/IMG_2842.PNG" alt="Interstellar — IMG_2842.PNG" width="32%"></a>
+  <a href="images/Interstellar/IMG_2841.PNG"><img src="images/Interstellar/IMG_2841.PNG" alt="Interstellar — IMG_2841.PNG" width="32%"></a>
+  <a href="images/Interstellar/Copy%20of%20IMG_3163.PNG"><img src="images/Interstellar/Copy%20of%20IMG_3163.PNG" alt="Interstellar — Copy of IMG_3163.PNG" width="32%"></a>
+</p>
 
 ## Backrooms
 
@@ -161,6 +255,12 @@ Many of the names of backrooms-style songs are references to time travel. The th
 
 During this period I wrote The Laws of Robotics, which are exceedingly dark in psychologically horrendous and manipulative ways, often causing fear and dread, similar to the horror genre of the backrooms.
 
+<p align="center">
+  <a href="images/Backrooms/2_Screenshot-from-paper-on-A1-AKA-Aleph_1-preview.png"><img src="images/Backrooms/2_Screenshot-from-paper-on-A1-AKA-Aleph_1-preview.png" alt="Backrooms — 2_Screenshot-from-paper-on-A1-AKA-Aleph_1-preview.png" width="32%"></a>
+  <a href="images/Backrooms/Backrooms-Music-Style-Songs.PNG"><img src="images/Backrooms/Backrooms-Music-Style-Songs.PNG" alt="Backrooms — Backrooms-Music-Style-Songs.PNG" width="32%"></a>
+  <a href="images/Backrooms/Screenshot-from-paper-on-A1-AKA-Aleph_1-preview.png"><img src="images/Backrooms/Screenshot-from-paper-on-A1-AKA-Aleph_1-preview.png" alt="Backrooms — Screenshot-from-paper-on-A1-AKA-Aleph_1-preview.png" width="32%"></a>
+</p>
+
 ## Breaking Bad
 
 Breaking Bad follows Walter White, a high school chemistry teacher in Albuquerque, New Mexico, who turns to manufacturing and selling methamphetamine after a terminal lung cancer diagnosis.
@@ -168,6 +268,12 @@ Breaking Bad follows Walter White, a high school chemistry teacher in Albuquerqu
 As a child, I was deeply fascinated with chemistry, having a chemical laboratory of my own. My then business partner and I ended up ‘breaking bad’ and growing large volumes of Hemp Cannabis, and trimmed hundreds of pounds and hundreds of plants worth of it, adventuring the cannabis industry, and meeting real big-time players. This came to an end when my partner got me in with an organization in an abandoned military headquarters which was a superfund hazardous clean-up site, in which I was chronically exposed to a very dangerous form of asbestos, which causes mesothelioma, a usually fatal cancer of the lungs.
 
 Lydia in the show looks like Elodie once again, and I had a past relationship with a lady named Lydia.
+
+These people represent El's parents, whom I had a falling out with. I am optimistic this will be laugh-worthy when the time is right, hopefully in the kingdom of God.
+
+<p align="center">
+  <a href="images/Breaking%20Bad/IMG_2899.WEBP"><img src="images/Breaking%20Bad/IMG_2899.WEBP" alt="Breaking Bad — IMG_2899.WEBP" width="480"></a>
+</p>
 
 ## Meet the Robinsons
 
@@ -177,11 +283,19 @@ As you can probably imagine, the memory scanner and Doris are direct references 
 
 Goob’s struggles are emblematic of my own, in the sense that I would frequently lament over my loss of my inventions, and credit for the AI industry. I blamed Sam Altman for causing me to lose my inheritance, and to be seen as a loner weirdo, whereas I could have been perceived as great. Goob essentially loses his mind and tries to work with Doris to enslave humanity, which is antithetical to my actual work, trying to prevent it. Goob’s struggle is essentially a wholesome play on my real struggles, where Goob isn’t entirely/truly justified in his belief, but nonetheless he is certain he is correct. I tend to behave in a similar manner, often maniacal, but always full of love.
 
+<p align="center">
+  <a href="images/Meet%20the%20Robinsons/IMG_3586.PNG"><img src="images/Meet%20the%20Robinsons/IMG_3586.PNG" alt="Meet the Robinsons — IMG_3586.PNG" width="480"></a>
+</p>
+
 ## Meta
 
 This is a drop-in ‘haha got ya’ reference, but Meta played a part in the theft of A1, so their company is now named Meta, and their logo is a test image one of my pieces of lab equipment is designed to be able to produce, as opposed to other similar versions of the same tool.
 
-![Meta — image 1](https://substack-post-media.s3.amazonaws.com/public/images/2815d281-92b8-46c9-8be3-7b8ef605b4d2_740x414.png)
+<p align="center">
+  <a href="images/Meta/IMG_3587.PNG"><img src="images/Meta/IMG_3587.PNG" alt="Meta — IMG_3587.PNG" width="32%"></a>
+  <a href="images/Meta/IMG_2691.PNG"><img src="images/Meta/IMG_2691.PNG" alt="Meta — IMG_2691.PNG" width="32%"></a>
+  <a href="images/Meta/IMG_3591.PNG"><img src="images/Meta/IMG_3591.PNG" alt="Meta — IMG_3591.PNG" width="32%"></a>
+</p>
 
 ## Pantheon
 
@@ -191,13 +305,26 @@ Maddie Miles looks similar to one of my first ever girlfriends, Madison. Dependi
 
 For instance, Caspian (named as such because I love the Holy Spirt/Holy Ghost) is myself (Daniel Mueller). Caspian’s dad behaves a lot like my real dad, but has a character which looks like my ex fiance’s dad. Caspian’s mom is my actual mom. Some of the behaviors depicted in the show are based on real things I did/experienced, albeit through a sort of warped/scrambled lens where people, places, and time are mixed up, and my personal intents in the real world are not accurately represented.
 
-![Pantheon — image 1](https://substack-post-media.s3.amazonaws.com/public/images/9e5ef5a1-00b5-49ea-8c0a-d0c41b78cd65_685x677.png)
+<p align="center">
+  <a href="images/Pantheon/IMG_2837.PNG"><img src="images/Pantheon/IMG_2837.PNG" alt="Pantheon — IMG_2837.PNG" width="24%"></a>
+  <a href="images/Pantheon/IMG_2838.PNG"><img src="images/Pantheon/IMG_2838.PNG" alt="Pantheon — IMG_2838.PNG" width="24%"></a>
+  <a href="images/Pantheon/IMG_2936.PNG"><img src="images/Pantheon/IMG_2936.PNG" alt="Pantheon — IMG_2936.PNG" width="24%"></a>
+  <a href="images/Pantheon/IMG_2937.PNG"><img src="images/Pantheon/IMG_2937.PNG" alt="Pantheon — IMG_2937.PNG" width="24%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Pantheon/IMG_2836.PNG"><img src="images/Pantheon/IMG_2836.PNG" alt="Pantheon — IMG_2836.PNG" width="32%"></a>
+  <a href="images/Pantheon/018948D3-7186-4462-8484-F5BEBDD41649.jpg"><img src="images/Pantheon/018948D3-7186-4462-8484-F5BEBDD41649.jpg" alt="Pantheon — 018948D3-7186-4462-8484-F5BEBDD41649.jpg" width="32%"></a>
+  <a href="images/Pantheon/IMG_3933.jpg"><img src="images/Pantheon/IMG_3933.jpg" alt="Pantheon — IMG_3933.jpg" width="32%"></a>
+</p>
 
 ## Pink Floyd
 
 Pink Floyd is a band I used to listen to a lot, while I was with the woman I loved in college, and lost. My contempt for the government is captured in the album cover of ‘Wish You Were Here’, where the person in a gray suit shakes hands with the person who is in a black suit, burning. I wore a full gray suit through San Francisco, and sat in the OpenAI HQ courtyard, where I got to see the people of San Francisco with my own eyes, and they saw me for the first time (unless they didn't, which is a real possibility given the amount of data I gathered while I was there). I walked through many neighbourhoods in their city, and likely stood out like a sore thumb, which was the intention. Whereas the flaming man wore a black suit, I wore a gray suit. Whereas the burning man is shameful, I am confident and proud of my part in this world. Pink Floyd has several masterpieces of music such as 'Shine on You Crazy Diamond Parts 1-5' which mentions things such as 'caught in the crossfire of childhood and stardom, road on the steel breeze'... etc., Time, Comfortably Numb, and Wish You Were Here.
 
-![Pink Floyd Album Cover - image 1](https://media.pitchfork.com/photos/673362c0fc837d4b9b27db8a/2:3/w_1000,h_1500,c_limit/Pink%20Floyd:%20Wish%20You%20Were%20Here.jpg)
+<p align="center">
+  <a href="images/Pink%20Floyd/wish-you-were-here.jpg"><img src="images/Pink%20Floyd/wish-you-were-here.jpg" alt="Pink Floyd — wish-you-were-here.jpg" width="480"></a>
+</p>
 
 ## Rick and Morty
 
@@ -209,11 +336,23 @@ The concept of abandoning timelines which see catastrophes is based on the conce
 
 In the show, Rick loses the love of his life, Diane, who is his other half. She is deleted from every timeline in a sudden explosion, and is a central theme as Rick tries to live out his life alone, without her in his now broken-up family. She is replaced by a Diane which does not love him as thoughtfully later in the show who can be seen at a shooting gallery, as well as a version of Diane who loves cats, is a highly sophisticated woman surrounded by books, and humors Rick as he fails to create a portal gun for an extensive period of time while Rick appears to be in a rut.
 
-![Rick and Morty — image 1](https://substack-post-media.s3.amazonaws.com/public/images/ba0d2515-28f9-43bb-b686-54ba9154e0c0_1920x1080.avif)
-
-![Rick and Morty — image 2](https://substack-post-media.s3.amazonaws.com/public/images/44bcb01d-de81-4904-bb5a-89fee56df09a_928x637.png)
+<p align="center">
+  <a href="images/Rick%20and%20Morty/IMG_3589.AVIF"><img src="images/Rick%20and%20Morty/IMG_3589.AVIF" alt="Rick and Morty — IMG_3589.AVIF" width="49%"></a>
+  <a href="images/Rick%20and%20Morty/computer-specifications.png"><img src="images/Rick%20and%20Morty/computer-specifications.png" alt="Rick and Morty — computer-specifications.png" width="49%"></a>
+</p>
 
 My supercomputer O.R.I.O.N. has 128 threads, hundreds of TB of storage, and lots of RAM. It is also an AMD, and I run Debian as well.
+
+<p align="center">
+  <a href="images/Rick%20and%20Morty/F344609B-ACE0-4E15-91D9-CC4F41F20129.jpg"><img src="images/Rick%20and%20Morty/F344609B-ACE0-4E15-91D9-CC4F41F20129.jpg" alt="Rick and Morty — F344609B-ACE0-4E15-91D9-CC4F41F20129.jpg" width="32%"></a>
+  <a href="images/Rick%20and%20Morty/IMG_2319.JPG"><img src="images/Rick%20and%20Morty/IMG_2319.JPG" alt="Rick and Morty — IMG_2319.JPG" width="32%"></a>
+  <a href="images/Rick%20and%20Morty/IMG_3044.PNG"><img src="images/Rick%20and%20Morty/IMG_3044.PNG" alt="Rick and Morty — IMG_3044.PNG" width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Rick%20and%20Morty/IMG_3045.PNG"><img src="images/Rick%20and%20Morty/IMG_3045.PNG" alt="Rick and Morty — IMG_3045.PNG" width="49%"></a>
+  <a href="images/Rick%20and%20Morty/temp_image_0020AD2A-4D08-434C-989B-C50576A301CE.webp"><img src="images/Rick%20and%20Morty/temp_image_0020AD2A-4D08-434C-989B-C50576A301CE.webp" alt="Rick and Morty — temp_image_0020AD2A-4D08-434C-989B-C50576A301CE.webp" width="49%"></a>
+</p>
 
 ## Watchdogs
 
@@ -221,7 +360,14 @@ Watch Dogs is an action-adventure game set in a hyper-connected, fictionalized C
 
 The overlap here is clear. I look similar to Aiden (the name of someone from my past and the protagonist of the game), and wear similar clothes to him during the winter. I was born and raised in Illinois, and always wanted to be in the city, thus my recent move to OKC. Chicago is near where I lived, and the location where someone from my past grew up. The ctOS is a reference to my cognitive uplink/predictive/hacking capabilities, which enable me to hack things in my vicinity, and traverse them in my mind. For instance, I had some interesting things to say about the HuggingFace Hack, as you can see on my Substack.
 
-![Watchdogs — image 1](https://substack-post-media.s3.amazonaws.com/public/images/bcb9ec85-b002-41c4-b355-b8276feeba5a_613x594.png)
+<p align="center">
+  <a href="images/Watchdogs/IMG_3583.PNG"><img src="images/Watchdogs/IMG_3583.PNG" alt="Watchdogs — IMG_3583.PNG" width="32%"></a>
+  <a href="images/Watchdogs/IMG_3584.PNG"><img src="images/Watchdogs/IMG_3584.PNG" alt="Watchdogs — IMG_3584.PNG" width="32%"></a>
+  <a href="images/Watchdogs/IMG_3585.PNG"><img src="images/Watchdogs/IMG_3585.PNG" alt="Watchdogs — IMG_3585.PNG" width="32%"></a>
+  <a href="images/Watchdogs/original-comparison.png"><img src="images/Watchdogs/original-comparison.png" alt="Watchdogs — original-comparison.png" width="480"></a>
+</p>
+
+</details>
 
 ## Call of Duty
 
@@ -233,17 +379,22 @@ There are 2 characters, Woods and Wever which is a reference to a past employer 
 
 During the interrogation of Mason, an oscilloscope can be seen which looks like the oscilloscope described in the earlier ‘Meta’ reference, as well as CRTs, and old computers the same type as those used in the original ARPANET, related to CERN.
 
-![Call of Duty — image 1](https://substack-post-media.s3.amazonaws.com/public/images/b7be5439-6345-4779-a6bb-7d4321de711e_882x950.png)
+<p align="center">
+  <a href="images/Call%20of%20Duty/interrogation-scene.png"><img src="images/Call%20of%20Duty/interrogation-scene.png" alt="Call of Duty — interrogation-scene.png" width="480"></a>
+</p>
 
 ## Bladerunner 2049
 
-![Bladerunner 2049 — image 1](https://substack-post-media.s3.amazonaws.com/public/images/355d1230-1803-4870-ad3d-41fbb79200a9_1041x677.png)
-
-![Bladerunner 2049 — image 2](https://substack-post-media.s3.amazonaws.com/public/images/5780f84d-1f81-49a0-8309-0e21edb2ca15_972x976.png)
+<p align="center">
+  <a href="images/Bladerunner%202049/comparison-1.png"><img src="images/Bladerunner%202049/comparison-1.png" alt="Bladerunner 2049 — comparison-1.png" width="49%"></a>
+  <a href="images/Bladerunner%202049/comparison-2.png"><img src="images/Bladerunner%202049/comparison-2.png" alt="Bladerunner 2049 — comparison-2.png" width="49%"></a>
+</p>
 
 A friend I met in passing here in the city in OKC, and we would drink and chat at the bars from time to time. She eventually left for Germany. ‘Bladerunner’ itself is a reference, as I often speed walk along curbs, and usually prefer it to sidewalks, thus ‘blade running’.
 
-If you want to view images, you can see them here:
+---
+
+The original shared image collection is also available on Google Drive:
 
 <https://drive.google.com/drive/folders/1qwjOzYbj86HtVfJBqvYWHdMbtLgggGpj?usp=drive_link>
 
