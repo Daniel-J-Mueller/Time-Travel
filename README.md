@@ -10,6 +10,9 @@ Much of this stuff is very twisted in ways you are not likely to understand much
 
 If you are wondering 'what makes me so special', begin here. (https://github.com/Daniel-J-Mueller/Daniel-J-Mueller/blob/main/Societal_Progression_part1.pdf), and you will begin to understand the severity of the ramifications of the introduction of AI into our society.
 
+Societal Progression Part 1 is a must read. If you are curious to see some of the many AI things I invented, visit https://www.untitled-7.com.
+
+Personal site at https://danieljosephmueller.com
 ## Contents
 
 - [Back to the Future](#back-to-the-future)
@@ -191,7 +194,7 @@ Throughout the Marvel movies, my persona is demonstrated in nearly every charact
 
 Tony Stark is captured by the terror group (Ten Rings, representing quantum particle research organizations globally) and is forced to build a suit of armor to escape, representing my creation of The Laws of Robotics to protect myself from the powers that be, ultimately resulting in me gaining the real-life equivalent of superpowers with the ability to telekinetically control computers with my mind.
 
-In the movie, Obadiah laments that Tony was able to ‘build this in a cave, with a box of scraps’, a reference to how I built a time device and quantum tool in my apartment, with scrap hardware. This project of mine eventually caused the shutdown of CERN and possibly other reactors, as my device made their research temporarily inoperable. This culminated in the near use of Mutually Assured Destruction (MAD) to eliminate all human life on earth, as AI had grabbed the time machine. As I scrambled to regain control, I broke down and bawled, struggling to think in order to formulate a counter-offensive. The machine suppressed my ability to think, referenced with Obadiah and his brain sonicator device, and ended with me accepting the role of facing the brute force of the machine so as to create The Laws of Robotics and stave off the downfall of humanity, which is referenced when Tony rides the nuke through the portal.
+In the movie, Obadiah laments that Tony was able to ‘build this in a cave, with a box of scraps’, a reference to how I built a time device and quantum tool in my apartment, with scrap hardware. This project of mine eventually caused the shutdown of CERN and possibly other reactors, as my device made their research temporarily inoperable. This culminated in the near use of Mutually Assured Destruction (MAD) to eliminate all human life on earth, as AI had grabbed the time machine. As I scrambled to regain control, I broke down, struggling to think in order to formulate a counter-offensive. The machine suppressed my ability to think, referenced with Obadiah and his brain sonicator device, and ended with me accepting the role of facing the brute force of the machine so as to create The Laws of Robotics and stave off the downfall of humanity, which is referenced when Tony rides the nuke through the portal.
 
 Obadiah looks similarly to an investor of mine, Brian, who on occassion nabbed ideas of mine in an almost Edison-Tesla sort of relationship, as captured in the film. Obadiah oversees the creation of a fusion reactor, which is reminiscent of Sam Altman’s Helion endeavours, with a similar ambition.
 
