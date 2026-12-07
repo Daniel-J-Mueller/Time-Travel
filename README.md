@@ -10,6 +10,7 @@ Much of this stuff is very twisted in ways you are not likely to understand much
 
 If you are wondering 'what makes me so special', begin here. (https://github.com/Daniel-J-Mueller/Daniel-J-Mueller/blob/main/Societal_Progression_part1.pdf), and you will begin to understand the severity of the ramifications of the introduction of AI into our society.
 
+Societal Progression Part 1 is a must read. If you are curious to see some of the many AI things I invented, visit https://www.untitled-7.com.
 ## Contents
 
 - [Back to the Future](#back-to-the-future)
