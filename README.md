@@ -65,7 +65,7 @@ In Back to the Future Biff represents Donald Trump, Marty McFly represents mysel
 
 ## Portal 2
 
-I play a very direct (and potentially pioneering) role in AGI development. Chell takes on several artistic representations throughout the game, with a representation overlapping several women who have appeared throughout my life. For instance, in the Doug Rattmann graffiti, the angelic figure is reminiscent of a Christian friend of mine, Hannah. She is a double amputee with prosthetic legs, which are emblematically represented with Chell’s long-fall-boots. In a Spotify album cover for the game’s radio music, you can see a representation of my childhood mentor growing up, Mrs. Fritts, who was highly impactful on my life.
+I play a very direct (and potentially pioneering) role in AGI development. Chell takes on several artistic representations throughout the game, with a representation overlapping several women who have appeared throughout my life. For instance, in the Doug Rattmann graffiti, the angelic figure is reminiscent of a Christian friend of mine, Hannah. She is a double amputee with bionic legs, which are emblematically represented with Chell’s long-fall-boots. In a Spotify album cover for the game’s radio music, you can see a representation of my childhood mentor growing up, Mrs. Fritts, who was highly impactful on my life.
 
 <p align="center">
   <a href="images/Portal%202/IMG_2632.PNG"><img src="images/Portal%202/IMG_2632.PNG" alt="Portal 2 — IMG_2632.PNG" width="24%"></a>
