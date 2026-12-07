@@ -195,7 +195,9 @@ For instance, Caspian (named as such because I love the Holy Spirt/Holy Ghost) i
 
 ## Pink Floyd
 
-Pink Floyd is a band I used to listen to a lot, while I was with the woman I loved in college, and lost. My contempt for the government is captured in the album cover of ‘Wish You Were Here’, where the person in a gray suit shakes hands with the person who is in a black suit, burning. I wore a full gray suit through San Francisco, and sat in the OpenAI HQ courtyard, where I got to see the people of San Francisco with my own eyes, and they got to see me. I walked through many neighbourhoods in their city, and likely stood out like a sore thumb, which was the intention.
+Pink Floyd is a band I used to listen to a lot, while I was with the woman I loved in college, and lost. My contempt for the government is captured in the album cover of ‘Wish You Were Here’, where the person in a gray suit shakes hands with the person who is in a black suit, burning. I wore a full gray suit through San Francisco, and sat in the OpenAI HQ courtyard, where I got to see the people of San Francisco with my own eyes, and they saw me for the first time (unless they didn't, which is a real possibility given the amount of data I gathered while I was there). I walked through many neighbourhoods in their city, and likely stood out like a sore thumb, which was the intention. Whereas the flaming man wore a black suit, I wore a gray suit. Whereas the burning man is shameful, I am confident and proud of my part in this world. Pink Floyd has several masterpieces of music such as 'Shine on You Crazy Diamond Parts 1-5' which mentions things such as 'caught in the crossfire of childhood and stardom, road on the steel breeze'... etc., Time, Comfortably Numb, and Wish You Were Here.
+
+![Pink Floyd Album Cover - image 1](https://media.pitchfork.com/photos/673362c0fc837d4b9b27db8a/2:3/w_1000,h_1500,c_limit/Pink%20Floyd:%20Wish%20You%20Were%20Here.jpg)
 
 ## Rick and Morty
 
