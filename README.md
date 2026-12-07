@@ -207,7 +207,7 @@ The parallels here are obvious, and I will list a few specific examples. The bra
 
 The concept of abandoning timelines which see catastrophes is based on the concept of seeing into the future, observing something really bad, and not doing that, thus causing our timeline to shift into a new, desirable one.
 
-In the show, Rick loses the love of his life, Diane, who is his other half. She is deleted from every timeline, and is a central theme as Rick tries to live out his life alone, without her in his now broken-up family.
+In the show, Rick loses the love of his life, Diane, who is his other half. She is deleted from every timeline in a sudden explosion, and is a central theme as Rick tries to live out his life alone, without her in his now broken-up family. She is replaced by a Diane which does not love him as thoughtfully later in the show who can be seen at a shooting gallery, as well as a version of Diane who loves cats, is a highly sophisticated woman surrounded by books, and humors Rick as he fails to create a portal gun for an extensive period of time while Rick appears to be in a rut.
 
 ![Rick and Morty — image 1](https://substack-post-media.s3.amazonaws.com/public/images/ba0d2515-28f9-43bb-b686-54ba9154e0c0_1920x1080.avif)
 
