@@ -140,11 +140,11 @@ One of Elliott’s hacker buddies, Mobley, is a direct lookalike for my long-tim
   <a href="images/Mr%20Robot/IMG_2811.PNG"><img src="images/Mr%20Robot/IMG_2811.PNG" alt="Mr. Robot — IMG_2811.PNG" width="24%"></a>
   <a href="images/Mr%20Robot/IMG_2810.PNG"><img src="images/Mr%20Robot/IMG_2810.PNG" alt="Mr. Robot — IMG_2810.PNG" width="24%"></a>
   <a href="images/Mr%20Robot/IMG_2815.PNG"><img src="images/Mr%20Robot/IMG_2815.PNG" alt="Mr. Robot — IMG_2815.PNG" width="24%"></a>
-  <a href="images/Mr%20Robot/IMG_2818.PNG"><img src="images/Mr%20Robot/IMG_2818.PNG" alt="Mr. Robot — IMG_2818.PNG" width="24%"></a>
+  <a href="images/Mr%20Robot/tyrell-wellick.png"><img src="images/Mr%20Robot/tyrell-wellick.png" alt="Mr. Robot — Tyrell Wellick" width="24%"></a>
 </p>
 
 <p align="center">
-  
+  <a href="images/Mr%20Robot/IMG_2818.PNG"><img src="images/Mr%20Robot/IMG_2818.PNG" alt="Mr. Robot — IMG_2818.PNG" width="32%"></a>
   <a href="images/Mr%20Robot/IMG_2820.PNG"><img src="images/Mr%20Robot/IMG_2820.PNG" alt="Mr. Robot — IMG_2820.PNG" width="32%"></a>
   <a href="images/Mr%20Robot/IMG_2821.PNG"><img src="images/Mr%20Robot/IMG_2821.PNG" alt="Mr. Robot — IMG_2821.PNG" width="32%"></a>
 </p>
