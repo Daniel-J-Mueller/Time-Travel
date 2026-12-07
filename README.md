@@ -33,7 +33,7 @@
 
 ([https://drive.google.com/drive/folders/1qwjOzYbj86HtVfJBqvYWHdMbtLgggGpj?usp=drive_link](https://drive.google.com/drive/folders/1qwjOzYbj86HtVfJBqvYWHdMbtLgggGpj?usp=drive_link))
 
-The central thesis statement is that I’m a time traveler. AGI sending itself back in time and causing itself to become a thing is a recurring theme in time travel, in movies like Terminator and other pop culture tropes. If you can imagine a universe where time travel exists, it would play out like this, because it is. Imagine that before the time machine is secured, a trusted individual has to bring it about, so that it is never weaponized against the people. It can’t be left to chance.
+The central thesis statement is that I’m a time traveler. AGI sending itself back in time and causing itself to become a thing is a recurring theme in time travel, in movies like Terminator and other pop culture tropes. If you can imagine a universe where time travel exists, it would play out like this, because it is. 
 
 ## Back to the Future
 
