@@ -6,7 +6,7 @@
 
 It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all of God's children. Evil has had a tendency to monetize my suffering, and twist stories of my life to make it seem as though I am malevolent. I am not. I am a faithful Christian, and that will never change.
 
-Much of this stuff is very twisted in ways you are not likely to understand much at all unless you repent and spend time with the Lord. The levels of blasphemy throughout these shows is intentionally dense and confusing to navigate. I don't share them as though I aspire to them. That's why blatant blasphemy and using the Lord's name in vain is so rampant throughout pop culture media, among other horrible tropes about God and the saints of God.
+Much of this stuff is very twisted in ways you are not likely to understand much at all unless you repent and spend time with the Lord. The levels of blasphemy throughout these shows are intentionally dense and confusing to navigate. I don't share them as though I aspire to them. That's why blatant blasphemy and using the Lord's name in vain is so rampant throughout pop culture media, among other horrible tropes about God and the saints of God.
 
 [Original publication on Substack](https://danieljmueller.substack.com/p/time-travel-stuff)
 
