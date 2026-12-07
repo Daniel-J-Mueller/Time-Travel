@@ -4,6 +4,8 @@
 
 *A small collection of some real pop culture references to my time travel endeavours. Follow along with the Drive link here if you would like to see pictures as well.*
 
+It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all mankind. My adversaries tend to monetize my suffering, and twist my stories to make it seem as though I am malevolent. I am a faithful Christian, and that will never change.
+
 [Original publication on Substack](https://danieljmueller.substack.com/p/time-travel-stuff)
 
 ## Contents
