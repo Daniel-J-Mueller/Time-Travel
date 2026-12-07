@@ -43,7 +43,9 @@ The door image is my actual front door growing up, I used to climb up on the sil
 
 Clara from Back to the Future III is based on Clara the kitty cat, whom I love and loved dearly.
 
-In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other Easter eggs.
+In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other things.
+
+![Donald Trump](https://drive.google.com/drive/folders/11g9uJRVqo9KvGkrslT8cWmFrIbzexyKe)
 
 ## Portal 2
 
