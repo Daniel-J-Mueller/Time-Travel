@@ -43,7 +43,7 @@ The door image is my actual front door growing up, I used to climb up on the sil
 
 Clara from Back to the Future III is based on Clara the kitty cat, whom I love and loved dearly.
 
-In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other things. For instance, the book in clear wrap is a reference to a Popular Science magazine I would keep on my coffee table, which was from the year 1940 or so.
+In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other things. For instance, the book in clear wrap is a reference to a Popular Science magazine I would keep on my coffee table, which was from the year 1950 or so.
 
 <p align="center">
   <a href="images/Back%20to%20the%20Future/IMG_3077-preview.png"><img src="images/Back%20to%20the%20Future/IMG_3077-preview.png" alt="Back to the Future — IMG_3077-preview.png" width="24%"></a>
