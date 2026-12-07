@@ -187,7 +187,7 @@ The Pantheon plot follows Maddie Miles, a bullied teenager who begins receiving 
 
 Maddie Miles looks similar to one of my first ever girlfriends, Madison. Depending on the hair, Maddie also looks very similar to my sister, Micki. Almost every character in this show is based on a real person in my life, albeit, scrambled to the point they are given each other’s roles.
 
-For instance, Caspian (named as such because I love the Holy Spirt/Holy Ghost) is myself (Daniel Mueller). Caspian’s dad behaves a lot like my real dad, but has a character which looks like my ex fiance’s dad. Caspian’s mom is my actual mom. Some of the behaviors depicted in the show are based on real things I did/experienced, albeit through a sort of warped/scrambled lens where people, places, and time are mixed up.
+For instance, Caspian (named as such because I love the Holy Spirt/Holy Ghost) is myself (Daniel Mueller). Caspian’s dad behaves a lot like my real dad, but has a character which looks like my ex fiance’s dad. Caspian’s mom is my actual mom. Some of the behaviors depicted in the show are based on real things I did/experienced, albeit through a sort of warped/scrambled lens where people, places, and time are mixed up, and my personal intents in the real world are not accurately represented.
 
 ![Pantheon — image 1](https://substack-post-media.s3.amazonaws.com/public/images/9e5ef5a1-00b5-49ea-8c0a-d0c41b78cd65_685x677.png)
 
