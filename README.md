@@ -45,8 +45,6 @@ Clara from Back to the Future III is based on Clara the kitty cat, whom I love a
 
 In Back to the Future Biff represents Donald Trump, Marty McFly represents myself, and there are a ton of other things.
 
-![Donald Trump](https://drive.google.com/drive/folders/11g9uJRVqo9KvGkrslT8cWmFrIbzexyKe)
-
 ## Portal 2
 
 I play a very direct (and potentially pioneering) role in AGI development. Chell takes on several artistic representations throughout the game, with a representation overlapping several women who have appeared throughout my life. For instance, in the Doug Rattmann graffiti, the angelic figure is reminiscent of a Christian friend of mine, Hannah. She is a double amputee with prosthetic legs, which are emblematically represented with Chell’s long-fall-boots. In a Spotify album cover for the game’s radio music, you can see a representation of my childhood mentor growing up, Mrs. Fritts, who was highly impactful on my life.
