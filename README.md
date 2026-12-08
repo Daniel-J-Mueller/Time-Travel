@@ -6,7 +6,7 @@
 
 It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all of God's beautiful creation. Evil has had a tendency to monetize my suffering, and twist stories of my life to make it seem as though I am malevolent. I am not. I am a faithful Christian, and that will never change.
 
-Much of this stuff is very twisted in ways you are not likely to understand much at all unless you repent and spend time in the Word. The levels of blasphemy throughout these shows are intentionally dense and confusing to navigate. I don't share them as though I aspire to them. That's why blatant blasphemy and using the Lord's name in vain is so rampant throughout pop culture media, among other horrible tropes about God and the saints of God.
+Much of this stuff is very twisted in ways you are not likely to understand much at all unless you repent and spend time with Jesus. The levels of blasphemy throughout these shows are intentionally dense and confusing to navigate. I don't share them as though I aspire to them. That's seemingly why blatant blasphemy and using the Lord's name in vain is so rampant throughout pop culture media, among other horrible tropes about God and the saints of God.
 
 If you are wondering 'what makes me so special', begin here. (https://github.com/Daniel-J-Mueller/Daniel-J-Mueller/blob/main/Societal_Progression_part1.pdf), and you will begin to understand the severity of the ramifications of the introduction of AI into our society.
 
@@ -269,11 +269,11 @@ During this period I wrote The Laws of Robotics, which are exceedingly dark in p
 
 Breaking Bad follows Walter White, a high school chemistry teacher in Albuquerque, New Mexico, who turns to manufacturing and selling methamphetamine after a terminal lung cancer diagnosis.
 
-As a child, I was deeply fascinated with chemistry, having a chemical laboratory of my own. My then business partner and I ended up ‘breaking bad’ and growing large volumes of Hemp Cannabis, and trimmed hundreds of pounds and hundreds of plants worth of it, adventuring the cannabis industry, and meeting real big-time players. This came to an end when my partner got me in with an organization in an abandoned military headquarters which was a superfund hazardous clean-up site, in which I was chronically exposed to a very dangerous form of asbestos, which causes mesothelioma, a usually fatal cancer of the lungs.
+As a child, I was deeply fascinated with chemistry, having a chemical laboratory of my own. My then business partner and I ended up ‘breaking bad’ and growing large volumes of Hemp Cannabis, and trimmed hundreds of pounds and hundreds of plants worth of it, adventuring the legal cannabis industry. Shortly thereafter I found work in an abandoned military headquarters which was a superfund hazardous clean-up site, in which I was possibly exposed to a very dangerous form of asbestos, which can cause mesothelioma, a typically fatal cancer of the lungs much later in life.
 
 Lydia in the show looks like Elodie once again, and I had a past relationship with a lady named Lydia.
 
-These people represent El's parents, whom I had a falling out with. I am optimistic this will be laugh-worthy when the time is right, hopefully in the kingdom of God.
+These people represent El's parents, whom I had a falling out with. I am optimistic this will be laugh-worthy when the time is right, hopefully renewed in the kingdom of God.
 
 <p align="center">
   <a href="images/Breaking%20Bad/IMG_2899.WEBP"><img src="images/Breaking%20Bad/IMG_2899.WEBP" alt="Breaking Bad — IMG_2899.WEBP" width="480"></a>
