@@ -1,5 +1,7 @@
 # Time Travel Stuff
 
+SCROLL TO BROWSE GALLERY
+
 **Daniel Mueller** · Sep 14, 2026
 
 *A small collection of some real pop culture references to my time travel endeavours. I am not joking about this, and it is not tongue in cheek. Images are included below alongside the commentary. Click any image to view it at full size.*
