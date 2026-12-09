@@ -334,7 +334,7 @@ Pink Floyd is a band I used to listen to a lot, while I was with the woman I lov
 
 ## Rick and Morty
 
-Rick and Morty follows the chaotic misadventures of Rick Sanchez, a cynical and genius mad scientist, and his easily stressed grandson, Morty Smith. Rick's portal gun allows them to visit infinite realities, though his reckless nihilism often causes apocalyptic disasters that force them to abandon dimensions and replace their alternate selves.
+Rick and Morty follows the chaotic misadventures of Rick Daniel Sanchez, a cynical and genius mad scientist, and his easily stressed grandson, Morty Smith. Rick's portal gun allows them to visit infinite realities, though his reckless nihilism often causes apocalyptic disasters that force them to abandon dimensions and replace their alternate selves.
 
 The parallels here are obvious, and I will list a few specific examples. The brain device on his desk represents my EEG headset. The ‘Time Travel Stuff’ box on his shelf represents the actual box I keep my time travel stuff in, between experiments. In some of the later seasons, the overlap is highly direct. For instance, in one scene, Evil Morty and Rick are fighting and their nanobots are fighting each other’s nanobots, which is a reference to the cognitive warfare between myself and Sam Altman/the CIA.
 
