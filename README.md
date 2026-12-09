@@ -379,7 +379,7 @@ The overlap here is clear. I look similar to Aiden (the name of someone from my 
 
 The single-player campaign of Call of Duty: Black Ops follows CIA operative Alex Mason as he is interrogated in 1968 to recall his past covert missions and decode a mysterious numbers broadcast.
 
-This is a direct reference to the real CIA, and my involvement/interrogation by them. 1968 is a reference to CERN, a particle research institution formed sometime prior to 1969. Mason is a character with troubling neurological symptoms which include the perception of a stream of numbers, sudden urges to kill key figures of government, and high-tension involvement in global politics. As he is interrogated, he hears the voice of figure ‘Resnov’ (a reference to a past buddy, ‘Rensimer’) who the player finds out is not real. The number stream is a real reference to a number stream I hear at times, to guide my behaviors/prevent some things from occurring.
+This is a direct reference to the real CIA, and my involvement/interrogation by them. 1968 is a reference to CERN, a particle research institution formed sometime prior to 1969. Mason is a character with troubling neurological symptoms which include the perception of a stream of numbers, sudden urges to kill key figures of government, and high-tension involvement in global politics. As he is interrogated, he hears the voice of figure ‘Resnov’ (a reference to a past buddy, ‘Rensimer’) who the player finds out is not real. The number stream is a real reference to a number stream which alters my behaviors/conveys messages from future me.
 
 There are 2 characters, Woods and Wever which is a reference to a past employer of mine, ‘Weaver’, who had a 14 million pound pile of wood.
 
