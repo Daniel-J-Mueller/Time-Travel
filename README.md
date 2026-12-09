@@ -2,7 +2,7 @@
 
 **Daniel Mueller** · Sep 14, 2026
 
-*A small collection of some real pop culture references to my time travel endeavours. Images are included below alongside the commentary. Click any image to view it at full size.*
+*A small collection of some real pop culture references to my time travel endeavours. I am not joking about this, and it is not tongue in cheek. Images are included below alongside the commentary. Click any image to view it at full size.*
 
 It is important to note that this is a very small portion of the references to my life throughout pop-culture media. I have sacrificed much of my time and pleasure in the pursuit of the benefit of all of God's beautiful creation. Evil has had a tendency to monetize my suffering, and twist stories of my life to make it seem as though I am malevolent. I am not. I am a faithful Christian, and that will never change.
 
