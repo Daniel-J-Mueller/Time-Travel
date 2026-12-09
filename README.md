@@ -217,6 +217,10 @@ Tony has a digital assistant, J.A.R.V.I.S., whom he barks orders at and uses as 
   <a href="images/Marvel%20Movies/IMG_3220.jpg"><img src="images/Marvel%20Movies/IMG_3220.jpg" alt="Iron Man — IMG_3220.jpg" width="24%"></a>
 </p>
 
+<p align="center">
+  <a href="images/Marvel%20Movies/IMG_3217.PNG"><img src="images/Marvel%20Movies/IMG_3217.PNG" alt="Iron Man — Helion — IMG_3217.PNG" width="480"></a>
+</p>
+
 ## Black Mirror
 
 Black Mirror is a phycological horror/drama series aimed to shed light on some fascinating and unnerving possibilities presented by frontier AI, and other technological paradigms such as ‘Big Data’. It explores themes related to privacy, trust, and sentience.
@@ -238,7 +242,6 @@ This parallels my encounter with AI companies, whom I believe are endangering hu
   <a href="images/Dr%20Seuss/IMG_2941.PNG"><img src="images/Dr%20Seuss/IMG_2941.PNG" alt="The Lorax — IMG_2941.PNG" width="24%"></a>
   <a href="images/Dr%20Seuss/IMG_2942.PNG"><img src="images/Dr%20Seuss/IMG_2942.PNG" alt="The Lorax — IMG_2942.PNG" width="24%"></a>
   <a href="images/Dr%20Seuss/IMG_2943.PNG"><img src="images/Dr%20Seuss/IMG_2943.PNG" alt="The Lorax — IMG_2943.PNG" width="24%"></a>
-  <a href="images/Dr%20Seuss/IMG_3217.PNG"><img src="images/Dr%20Seuss/IMG_3217.PNG" alt="The Lorax — IMG_3217.PNG" width="24%"></a>
 </p>
 
 ## Interstellar
