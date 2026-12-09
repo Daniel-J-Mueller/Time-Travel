@@ -323,6 +323,7 @@ For instance, Caspian (named as such because I love the Holy Spirt/Holy Ghost) i
   <a href="images/Pantheon/018948D3-7186-4462-8484-F5BEBDD41649.jpg"><img src="images/Pantheon/018948D3-7186-4462-8484-F5BEBDD41649.jpg" alt="Pantheon — 018948D3-7186-4462-8484-F5BEBDD41649.jpg" width="32%"></a>
   <a href="images/Pantheon/IMG_3933.jpg"><img src="images/Pantheon/IMG_3933.jpg" alt="Pantheon — IMG_3933.jpg" width="32%"></a>
   <a href="images/Pantheon/renee.jpeg"><img src="images/Pantheon/renee.jpeg" alt="renee.jpeg" width="32%"></a>
+  <a href="images/Pantheon/caspian.jpeg"><img src="images/Pantheon/caspian.jpeg" alt="Caspian" width="32%"></a>
 </p>
 
 ## Pink Floyd
