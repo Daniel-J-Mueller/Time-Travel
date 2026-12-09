@@ -375,6 +375,11 @@ The overlap here is clear. I look similar to Aiden (the name of someone from my 
   <a href="images/Watchdogs/original-comparison.png"><img src="images/Watchdogs/original-comparison.png" alt="Watchdogs — original-comparison.png" width="480"></a>
 </p>
 
+<p align="center">
+  <a href="images/Watchdogs/me-watchdogs.jpeg"><img src="images/Watchdogs/me-watchdogs.jpeg" alt="Me — Watchdogs" width="49%"></a>
+  <a href="images/Watchdogs/Aiden-pierce.png"><img src="images/Watchdogs/Aiden-pierce.png" alt="Aiden Pearce" width="49%"></a>
+</p>
+
 </details>
 
 ## Call of Duty
