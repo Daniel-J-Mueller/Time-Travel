@@ -17,6 +17,15 @@ If you are wondering 'what makes me so special', begin here. (https://github.com
 Societal Progression Part 1 is a must read. If you are curious to see some of the many AI things I invented, visit https://www.untitled-7.com.
 
 Personal site at https://danieljosephmueller.com
+
+## Note about Lookalikes
+Casting lookalikes doesn't just happen on accident. Look at how hard it is for these folks to cast lookalikes with a budget, time, and the intention to do so, with makeup artists.
+
+
+<p align="center">
+  <a href="images/lookalikes.jpeg"><img src="images/lookalikes.jpeg" alt="OpenAI Lookalikes" width="24%"></a>
+</p>
+
 ## Contents
 
 - [Back to the Future](#back-to-the-future)
