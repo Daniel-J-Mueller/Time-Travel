@@ -23,7 +23,7 @@ Casting lookalikes doesn't just happen on accident. Look at how hard it is for t
 
 
 <p align="center">
-  <a href="images/lookalikes.jpeg"><img src="images/lookalikes.jpeg" alt="OpenAI Lookalikes" width="24%"></a>
+  <a href="images/lookalikes.jpeg"><img src="images/lookalikes.jpeg" alt="OpenAI Lookalikes" width="48%"></a>
 </p>
 
 ## Contents
