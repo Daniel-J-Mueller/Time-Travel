@@ -142,6 +142,7 @@ In the same episode, Tyrell Wellick appears in Steel Mountain, talking to Elliot
 
 One of Elliott’s hacker buddies, Mobley, is a direct lookalike for my long-time friend Shane, who is a video game designer who would hang around at my lab-space/hacker spot, represented as the f(un) Society (F Society) arcade.
 
+FBI Agent Dominique is played by an individual looking remarkably similar to one of Amelia’s vet school friends, Dana
 <p align="center">
   <a href="images/Mr%20Robot/IMG_2875.PNG"><img src="images/Mr%20Robot/IMG_2875.PNG" alt="Mr. Robot — IMG_2875.PNG" width="24%"></a>
   <a href="images/Mr%20Robot/IMG_2874.PNG"><img src="images/Mr%20Robot/IMG_2874.PNG" alt="Mr. Robot — IMG_2874.PNG" width="24%"></a>
@@ -168,12 +169,11 @@ One of Elliott’s hacker buddies, Mobley, is a direct lookalike for my long-tim
   <a href="images/Dark/IMG_3020.PNG"><img src="images/Dark/IMG_3020.PNG" alt="Dark — IMG_3020.PNG" width="32%"></a>
 </p>
 
-FBI Agent Dominique is played by an individual looking remarkably similar to one of Amelia’s vet school friends, Dana
-
 <p align="center">
   <a href="images/Mr%20Robot/dominique.jpg"><img src="images/Mr%20Robot/dominique.jpg" alt="FBI Agent Dominique" width="49%"></a>
   <a href="images/Mr%20Robot/dana.jpg"><img src="images/Mr%20Robot/dana.jpg" alt="Dana holding a dog" width="49%"></a>
 </p>
+
 
 ## Dark
 
