@@ -168,6 +168,13 @@ One of Elliott’s hacker buddies, Mobley, is a direct lookalike for my long-tim
   <a href="images/Dark/IMG_3020.PNG"><img src="images/Dark/IMG_3020.PNG" alt="Dark — IMG_3020.PNG" width="32%"></a>
 </p>
 
+FBI Agent Dominique is played by an individual looking remarkably similar to one of Amelia’s vet school friends, Dana
+
+<p align="center">
+  <a href="images/Mr%20Robot/dominique.jpg"><img src="images/Mr%20Robot/dominique.jpg" alt="FBI Agent Dominique" width="49%"></a>
+  <a href="images/Mr%20Robot/dana.jpg"><img src="images/Mr%20Robot/dana.jpg" alt="Dana holding a dog" width="49%"></a>
+</p>
+
 ## Dark
 
 Dark is a German science-fiction mystery thriller series on Netflix that follows four interconnected families in the fictional German town of Winden as they search for a missing child and uncover a multi-generational time-travel conspiracy. My first business partner with the last name of ‘Greiner’ (South German and Swiss-German origin) and myself (Mueller, East Berlin origin) worked together on intriguing theoretical projects, and real hardware endeavors. His father and grandfather also invested in our company.
@@ -374,6 +381,11 @@ My supercomputer O.R.I.O.N. has 128 threads, hundreds of TB of storage, and lots
 <p align="center">
   <a href="images/Rick%20and%20Morty/IMG_3045.PNG"><img src="images/Rick%20and%20Morty/IMG_3045.PNG" alt="Rick and Morty — IMG_3045.PNG" width="49%"></a>
   <a href="images/Rick%20and%20Morty/temp_image_0020AD2A-4D08-434C-989B-C50576A301CE.webp"><img src="images/Rick%20and%20Morty/temp_image_0020AD2A-4D08-434C-989B-C50576A301CE.webp" alt="Rick and Morty — temp_image_0020AD2A-4D08-434C-989B-C50576A301CE.webp" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="images/Rick%20and%20Morty/diane.jpg"><img src="images/Rick%20and%20Morty/diane.jpg" alt="Diane and Rick in the lab" width="49%"></a>
+  <a href="images/Rick%20and%20Morty/amelia.jpg"><img src="images/Rick%20and%20Morty/amelia.jpg" alt="Amelia in her veterinary white coat" width="49%"></a>
 </p>
 
 ## Watchdogs
