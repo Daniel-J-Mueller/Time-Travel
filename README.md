@@ -395,11 +395,12 @@ Watch Dogs is an action-adventure game set in a hyper-connected, fictionalized C
 The overlap here is clear. I look similar to Aiden (the name of someone from my past and the protagonist of the game), and wear similar clothes to him during the winter. I was born and raised in Illinois, and always wanted to be in the city, thus my recent move to OKC. Chicago is near where I lived, and the location where someone from my past grew up. The ctOS is a reference to my cognitive uplink/predictive/hacking capabilities, which enable me to hack things in my vicinity, and traverse them in my mind. For instance, I had some interesting things to say about the HuggingFace Hack, as you can see on my Substack. (True story)
 
 <p align="center">
-  <a href="images/Watchdogs/IMG_3583.PNG"><img src="images/Watchdogs/IMG_3583.PNG" alt="Watchdogs — IMG_3583.PNG" width="32%"></a>
-  <a href="images/Watchdogs/IMG_3584.PNG"><img src="images/Watchdogs/IMG_3584.PNG" alt="Watchdogs — IMG_3584.PNG" width="32%"></a>
-  <a href="images/Watchdogs/IMG_3585.PNG"><img src="images/Watchdogs/IMG_3585.PNG" alt="Watchdogs — IMG_3585.PNG" width="32%"></a>
-  <a href="images/Watchdogs/original-comparison.png"><img src="images/Watchdogs/original-comparison.png" alt="Watchdogs — original-comparison.png" width="480"></a>
+  <a href="images/Watchdogs/IMG_3583.PNG"><img src="images/Watchdogs/IMG_3583.PNG" alt="Watchdogs — IMG_3583.PNG" width="48%"></a>
+  <a href="images/Watchdogs/IMG_3584.PNG"><img src="images/Watchdogs/IMG_3584.PNG" alt="Watchdogs — IMG_3584.PNG" width="48%"></a>
+  <br>
+  <a href="images/Watchdogs/original-comparison.png"><img src="images/Watchdogs/original-comparison.png" alt="Watchdogs — original-comparison.png" width="60%"></a>
 </p>
+
 
 <p align="center">
   <a href="images/Watchdogs/me-watchdogs.jpeg"><img src="images/Watchdogs/me-watchdogs.jpeg" alt="Me — Watchdogs" width="49%"></a>
