@@ -105,7 +105,7 @@ My childhood friends long speculated I had schizophrenia, as I talked to myself 
 
 There is some lore in the game about Cave Johnson being a shower curtain salesman. In recent times, I was hospitalized for an infection caused by the red mold/bacteria which kept cropping up in my apartment. I would sanitize the bathroom area, but it would keep coming back. I played Portal 2, and that reference actually compelled me to trash my old shower curtain, which revealed it had a thin and even coating of red mold/bacteria growing on it, which kept reinfecting the bathroom, likely saving my life.
 
-You can see in some of the Doug Rattmann photos text he scribbled around about him wanting ‘a life without pain’, and arguing with inanimate objects about the end times and scribbling mad tales about machines other people don't doubt the legitimacy and danger of.
+You can see in some of the Doug Rattmann photos text he scribbled around about him wanting ‘a life without pain’, and arguing with inanimate objects about the end times and scribbling mad tales about machines other people doubted the legitimacy and danger of.
 
 <p align="center">
   <a href="images/Portal%202/IMG_2852.PNG"><img src="images/Portal%202/IMG_2852.PNG" alt="Portal 2 — IMG_2852.PNG" width="24%"></a>
